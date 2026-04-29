@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Superman Help Desk",
+    "slug": "trilha-react-native-components",
+    "version": "1.0.0",
+    "icon": "./assets/super.png",
+    "splash": {
+      "image": "./assets/super.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f5f5f5"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/super.png",
+        "backgroundColor": "#f5f5f5"
+      }
+    }
+  }
+}
